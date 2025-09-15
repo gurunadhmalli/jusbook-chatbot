@@ -1,0 +1,27 @@
+# --- Python Virtual Environment ---
+venv/
+jasbook/
+Lib/
+Scripts/
+pyvenv.cfg
+
+# --- Python Cache & Bytecode ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Jupyter & Config Files ---
+.ipynb_checkpoints
+share/
+etc/
+
+# --- Environment & Secrets ---
+.env
+*.env
+
+# --- Logs & Temporary Files ---
+*.log
+*.tmp
+*.swp
+.DS_Store

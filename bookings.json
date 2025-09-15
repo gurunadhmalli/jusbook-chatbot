@@ -1,0 +1,28 @@
+[
+  {
+    "slot_id": 2,
+    "slot_time": "2025-09-15 11:00",
+    "user_name": "You",
+    "contact": null,
+    "note": null,
+    "created_at": "2025-09-13T06:10:03.725445"
+  },
+  {
+    "slot_id": 1,
+    "slot_time": "2025-09-15 10:00",
+    "user_name": "You",
+    "contact": null,
+    "service": null,
+    "note": null,
+    "created_at": "2025-09-15T13:54:11.332032"
+  },
+  {
+    "slot_id": 3,
+    "slot_time": "2025-09-15 14:00",
+    "user_name": "You",
+    "contact": null,
+    "service": null,
+    "note": null,
+    "created_at": "2025-09-15T16:20:10.582190"
+  }
+]

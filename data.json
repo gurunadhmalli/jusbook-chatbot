@@ -1,0 +1,57 @@
+{
+  "slots": [
+    {
+      "id": 1,
+      "time": "2025-09-15 10:00",
+      "available": false,
+      "booked_by": "You",
+      "booked_at": "2025-09-15T13:54:11.308100",
+      "service": null
+    },
+    {
+      "id": 2,
+      "time": "2025-09-15 11:00",
+      "available": false,
+      "booked_by": "You",
+      "booked_at": "2025-09-13T06:10:03.724719"
+    },
+    {
+      "id": 3,
+      "time": "2025-09-15 14:00",
+      "available": false,
+      "booked_by": "You",
+      "booked_at": "2025-09-15T16:20:10.541881",
+      "service": null
+    },
+    {
+      "id": 4,
+      "time": "2025-09-16 09:00",
+      "available": true
+    }
+  ],
+  "services": [
+    {
+      "id": 1,
+      "name": "General Consultation",
+      "duration_mins": 30,
+      "price": "\u00e2\u201a\u00b9500"
+    },
+    {
+      "id": 2,
+      "name": "Specialist Session",
+      "duration_mins": 45,
+      "price": "\u00e2\u201a\u00b91200"
+    },
+    {
+      "id": 3,
+      "name": "Online Follow-up",
+      "duration_mins": 15,
+      "price": "\u00e2\u201a\u00b9250"
+    }
+  ],
+  "contact": {
+    "phone": "+91-98765-43210",
+    "email": "support@jusbook.com",
+    "address": "123 Jusbook St, City"
+  }
+}
